@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VolunTrack - Give Back to the Community</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>VolunTrack</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">HOME PAGE</a></li>
+                <li><a href="#about" class="nav-link">ABOUT US</a></li>
+                <li><a href="#volunteering" class="nav-link">VOLUNTEERING</a></li>
+                <li><a href="#connect" class="nav-link">CONNECT</a></li>
+                <li><a href="#signin" class="nav-link">SIGN IN</a></li>
+                <li><a href="#create" class="nav-link nav-button">CREATE ACCOUNT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">GIVE BACK<br>TO THE COMMUNITY!</h1>
+            <p class="hero-subtitle">Finding volunteer opportunities in Nashua, NH and tracking your hours is easy with VolunTrack.</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" placeholder="Volunteer Title or Keyword" class="search-input">
+                    <button class="search-btn">Find Now!</button>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="volunteers-together">
+                    <h3>Volunteers together!</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">ABOUT US</h2>
+            <p class="about-description">Vihaan Shah created VolunTrack to enable people to connect, express themselves and establish meaningful relationships through volunteer work</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3 class="member-name">VIHAAN SHAH</h3>
+                    <p class="member-bio">Vihaan Shah is the creator and sole developer of VolunTrack. He built this entire platform from scratch, combining his passion for technology with a desire to make volunteer work more accessible and easy-to-use for everyone in the community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteering Section -->
+    <section id="volunteering" class="volunteering">
+        <div class="container">
+            <h2 class="section-title">NASHUA VOLUNTEERING OPPORTUNITIES</h2>
+            <p class="section-subtitle">Connect with local organizations making a difference in Nashua, NH</p>
+            <div class="opportunities-grid">
+                <div class="opportunity-card" data-org="soup-kitchen">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Nashua Soup Kitchen & Shelter</h3>
+                    <p>Help prepare meals and support our neighbors in need. Opportunities include meal preparation, serving, and administrative tasks.</p>
+                    <div class="org-details">
+                        <p><strong>Contact:</strong> nsks.org</p>
+                        <p><strong>Location:</strong> Downtown Nashua</p>
+                        <button class="learn-more-btn" onclick="showOrgDetails('soup-kitchen')">Learn More</button>
+                    </div>
+                </div>
+                <div class="opportunity-card" data-org="humane-society">
+                    <i class="fas fa-paw"></i>
+                    <h3>Humane Society for Greater Nashua</h3>
+                    <p>Care for cats and dogs, assist with administrative duties, and support adoption events. Help give animals a second chance.</p>
+                    <div class="org-details">
+                        <p><strong>Contact:</strong> hsfn.org</p>
+                        <p><strong>Location:</strong> Greater Nashua Area</p>
+                        <button class="learn-more-btn" onclick="showOrgDetails('humane-society')">Learn More</button>
+                    </div>
+                </div>
+                <div class="opportunity-card" data-org="city-nashua">
+                    <i class="fas fa-city"></i>
+                    <h3>City of Nashua Programs</h3>
+                    <p>Volunteer with municipal departments and community programs. Help with parks, recreation, and city events.</p>
+                    <div class="org-details">
+                        <p><strong>Contact:</strong> nashuanh.gov</p>
+                        <p><strong>Location:</strong> City-wide</p>
+                        <button class="learn-more-btn" onclick="showOrgDetails('city-nashua')">Learn More</button>
+                    </div>
+                </div>
+                <div class="opportunity-card" data-org="volunteer-match">
+                    <i class="fas fa-search"></i>
+                    <h3>Find More Opportunities</h3>
+                    <p>Discover hundreds of volunteer opportunities in Nashua through our partner networks and local organizations.</p>
+                    <div class="org-details">
+                        <p><strong>Platforms:</strong> VolunteerMatch, Volunteer NH</p>
+                        <p><strong>Coverage:</strong> Greater Nashua Area</p>
+                        <button class="learn-more-btn" onclick="showOrgDetails('volunteer-match')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="volunteer-stats">
+                <h3>Make an Impact in Nashua</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h4>50+</h4>
+                        <p>Local Organizations</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>200+</h4>
+                        <p>Volunteer Opportunities</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>24/7</h4>
+                        <p>Available Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="connect">
+        <div class="container">
+            <h2 class="section-title">CONNECT WITH NASHUA ORGANIZATIONS</h2>
+            <p class="section-subtitle">Direct contact information for local volunteer organizations</p>
+            
+            <div class="organizations-grid">
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Nashua Soup Kitchen & Shelter</h3>
+                    <p class="org-description">Providing meals and shelter to those in need in Greater Nashua</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://nsks.org" target="_blank">nsks.org</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Volunteer: <a href="https://nsks.org/volunteer" target="_blank">nsks.org/volunteer</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Downtown Nashua</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://nsks.org')">Visit Website</button>
+                </div>
+
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Humane Society for Greater Nashua</h3>
+                    <p class="org-description">Caring for cats and dogs while they wait for their forever homes</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://hsfn.org" target="_blank">hsfn.org</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Volunteer: <a href="https://hsfn.org/volunteer" target="_blank">hsfn.org/volunteer</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Greater Nashua Area</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://hsfn.org')">Visit Website</button>
+                </div>
+
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>City of Nashua Programs</h3>
+                    <p class="org-description">Municipal departments and community programs throughout the city</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://nashuanh.gov" target="_blank">nashuanh.gov</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Volunteer: <a href="https://nashuanh.gov/671/Volunteer-Opportunities" target="_blank">nashuanh.gov/volunteer</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: City-wide</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://nashuanh.gov/671/Volunteer-Opportunities')">Visit Website</button>
+                </div>
+
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>VolunteerMatch Nashua</h3>
+                    <p class="org-description">Comprehensive database of volunteer opportunities in Nashua</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://www.volunteermatch.org/search?l=nashua%2C+NH" target="_blank">volunteermatch.org</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Search: Nashua, NH opportunities</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Greater Nashua Area</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://www.volunteermatch.org/search?l=nashua%2C+NH')">Search Opportunities</button>
+                </div>
+
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Volunteer NH</h3>
+                    <p class="org-description">Statewide volunteer network including Nashua opportunities</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://volunteernh.galaxydigital.com" target="_blank">volunteernh.galaxydigital.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Search: NH volunteer opportunities</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Statewide (NH)</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://volunteernh.galaxydigital.com')">Browse Opportunities</button>
+                </div>
+
+                <div class="org-card">
+                    <div class="org-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Volunteer Greater Nashua</h3>
+                    <p class="org-description">Local volunteer coordination and community service programs</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://www.volunteergreaternashua.org" target="_blank">volunteergreaternashua.org</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Local: Greater Nashua coordination</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Greater Nashua Region</span>
+                        </div>
+                    </div>
+                    <button class="connect-btn" onclick="openWebsite('https://www.volunteergreaternashua.org')">Visit Website</button>
+                </div>
+            </div>
+
+            <div class="connect-cta">
+                <h3>Ready to Make a Difference?</h3>
+                <p>Choose an organization above to get started with volunteering in Nashua, NH</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary" onclick="document.querySelector('#volunteering').scrollIntoView({behavior: 'smooth'})">Explore Opportunities</button>
+                    <button class="cta-btn secondary" onclick="document.querySelector('#about').scrollIntoView({behavior: 'smooth'})">Learn About VolunTrack</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>VolunTrack</h3>
+                    <p>Making volunteer work accessible and rewarding for everyone.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#volunteering">Volunteering</a></li>
+                        <li><a href="#signin">Sign In</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@voluntrack.com</p>
+                    <p>Created by: Vihaan Shah</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VolunTrack. Created by Vihaan Shah. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
